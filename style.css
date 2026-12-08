@@ -105,6 +105,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .card.is-hot h3,.card.is-hot .price{color:#FBF6EE}
 .card.is-hot .price span{color:var(--gold-2)}
 .card.is-hot .feat li::before{border-color:var(--gold-2)}
+.card.is-hot .feat{color:#EFDFCE}
 .card.is-hot .price::after{color:#C6AEC0}
 .tag{position:absolute;top:-12px;inset-inline-end:18px;background:var(--gold);color:#3A1C2E;font-size:.72rem;font-weight:700;border-radius:999px;padding:4px 12px}
 .fine{font-size:.82rem;color:var(--muted);margin-top:16px}
